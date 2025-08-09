@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programma Settimanale Attività Pulimax</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .note {
+            height: 50px;
+        }
+        textarea {
+            width: 100%;
+            height: 100%;
+            box-sizing: border-box;
+        }
+        .controls {
+            margin-bottom: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .google-drive-link {
+            display: block;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f2f2f2;
+            text-decoration: none;
+            color: #000;
+        }
+        .person-select {
+            width: 100%;
+            box-sizing: border-box;
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 5px;
+            font-size: 14px;
+        }
+        .person-lando { color: orange; }
+        .person-siori { color: green; }
+        .person-tufaro { color: blue; }
+    </style>
+</head>
+<body>
+    <h1>Programma Settimanale Attività Pulimax</h1>
+    <form id="activity-form">
+        <p>Settimana che inizia dal: <input type="date" id="week-start"></p>
+        
+        <div class="controls">
+            <button type="reset">Resetta Risposte</button>
+            <button type="button" onclick="window.print()">Esporta in PDF</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Orario</th>
+                    <th>Lunedì</th>
+                    <th>Martedì</th>
+                    <th>Mercoledì</th>
+                    <th>Giovedì</th>
+                    <th>Venerdì</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="7">05:30 - 07:30</td>
+                    <td>Svuotare cestini <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Svuotare cestini <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Svuotare cestini <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Svuotare cestini <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Svuotare cestini <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td>Aspirare pavimento (tutto) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Aspirare pavimento (tutto) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Aspirare pavimento (tutto) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Aspirare pavimento (tutto) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Aspirare pavimento (tutto) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td>Lavare pavimento (tutto)* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare pavimento (tutto)* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare pavimento (tutto)* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare pavimento (tutto)* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare pavimento (tutto)* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td>Lavare bagni (sanitari) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare bagni (sanitari) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare bagni (sanitari) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare bagni (sanitari) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Lavare bagni (sanitari) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td>Pulizia tavolo sala meeting <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia tavolo sala meeting <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia tavolo sala meeting <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia tavolo sala meeting <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia tavolo sala meeting <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td>Togliere ditate porte ingresso e sicurezza* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Togliere ditate porte ingresso e sicurezza* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Togliere ditate porte ingresso e sicurezza* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Togliere ditate porte ingresso e sicurezza* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Togliere ditate porte ingresso e sicurezza* <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td>Appendere campioni S.C. del giorno prima <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Appendere campioni S.C. del giorno prima <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Appendere campioni S.C. del giorno prima <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Appendere campioni S.C. del giorno prima <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Appendere campioni S.C. del giorno prima <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td rowspan="2">07:30-11:30</td>
+                    <td>Polvere Sala meeting <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia lavelli <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Polvere dei davanzali <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia lavelli <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia profili interni+ragnatele <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+                <tr>
+                    <td colspan="5">Macinazione S.C. e Central Lab secondo priorità**</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">11:30-12:30</td>
+                    <td>Appendere Central Lab <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Svuotare carrelli S.C.+ aspirazione stufe <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Attività del mese <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Appendere Central Lab <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                    <td>Pulizia stanza NIR (ogni sett) e pulizia cappa NIR (ogni 2 sett) <select class="person-select"><option value="">-</option><option class="person-lando" value="lando">Lando</option><option class="person-siori" value="siori">Siori</option><option class="person-tufaro" value="tufaro">Tufaro</option></select></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Giorno</th>
+                    <th>Note Aggiuntive</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lunedì</td>
+                    <td class="note"><textarea></textarea></td>
+                </tr>
+                <tr>
+                    <td>Martedì</td>
+                    <td class="note"><textarea></textarea></td>
+                </tr>
+                <tr>
+                    <td>Mercoledì</td>
+                    <td class="note"><textarea></textarea></td>
+                </tr>
+                <tr>
+                    <td>Giovedì</td>
+                    <td class="note"><textarea></textarea></td>
+                </tr>
+                <tr>
+                    <td>Venerdì</td>
+                    <td class="note"><textarea></textarea></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="https://1drv.ms/f/c/03d9594cd6dd5e51/Ek6DojvzxBZAn3GVj2iBcHABQrbnSBmtldPrT0XFP4iMjA?e=3cxsUo" class="google-drive-link">Cartella di OneDrive</a>
+    </form>
+    <p>*Attività da non fare nel caso sia presente un solo operatore</p>
+    <p>** Aspirare bancone di lavoro a fine turno di macinazione</p>
+</body>
+</html>
